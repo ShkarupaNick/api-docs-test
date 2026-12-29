@@ -1,4 +1,4 @@
-## The `openapi` folder
+## The `openapi` folder (remote push C2)
 
 This folder contains your entrypoint `openapi.yaml`.
 
